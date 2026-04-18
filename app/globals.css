@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --background: 0 0% 3%;
+  --foreground: 0 0% 96%;
+  --muted: 0 0% 10%;
+  --muted-foreground: 0 0% 62%;
+  --accent: 0 0% 18%;
+  --accent-foreground: 0 0% 96%;
+  --primary: 0 0% 94%;
+  --primary-foreground: 0 0% 4%;
+  --secondary: 0 0% 13%;
+  --secondary-foreground: 0 0% 96%;
+  --destructive: 0 70% 52%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 16%;
+  --input: 0 0% 18%;
+  --ring: 0 0% 58%;
+}
+
+* {
+  @apply border-border;
+}
+
+html {
+  background: hsl(var(--background));
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-background text-foreground antialiased;
+  font-feature-settings: "rlig" 1, "calt" 1;
+  letter-spacing: 0;
+}
+
+::selection {
+  background: hsl(var(--foreground) / 0.18);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
